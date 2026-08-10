@@ -2,7 +2,7 @@
 
 **[Project Page](https://uniswap-av.github.io/)** · Code coming soon.
 
-Yuxuan Zhang<sup>1,2</sup>, Haozhong Xiong<sup>2</sup>, Jiayi Song<sup>2</sup>, Jinpeng Yu<sup>2</sup>, Yang Shi<sup>2</sup>, Jiaming Liu<sup>2</sup>, Ruihua Huang<sup>2</sup>, Liwei Wang<sup>1</sup> (corresponding author)
+Yuxuan Zhang<sup>1,2</sup>, Haozhong Xiong<sup>2</sup>, Jiayi Song<sup>2</sup>, Jinpeng Yu<sup>2</sup>, Yang Shi<sup>2</sup>, Jiaming Liu<sup>2</sup>, Ruihua Huang<sup>2</sup>, Liwei Wang<sup>1</sup>
 
 <sup>1</sup> The Chinese University of Hong Kong · <sup>2</sup> Qwen Applications Business Group of Alibaba
 
