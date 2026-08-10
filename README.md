@@ -6,6 +6,8 @@ Yuxuan Zhang<sup>1,2</sup>, Haozhong Xiong<sup>2</sup>, Jiayi Song<sup>2</sup>, 
 
 <sup>1</sup> The Chinese University of Hong Kong · <sup>2</sup> Qwen Applications Business Group of Alibaba
 
+![UniSwap teaser: a source talking video plus a reference identity (image and voice) yields a streaming joint identity swap — in real time, block-wise, and at hour scale](assets/teaser.webp)
+
 ## Abstract
 
 Talking-video character replacement requires coordinated transfer of appearance and voice while preserving the source motion, scene, linguistic content, and audio-video timing. Existing methods use separately optimized models for the two modalities, making audio-visual consistency difficult to enforce. **UniSwap** is the first framework for *streaming joint audio-visual identity replacement* in talking videos. Given a source video, a reference image, and a reference voice clip, UniSwap transfers the reference appearance and vocal timbre within a single audio-visual diffusion transformer while preserving the source content and dynamics.
@@ -19,6 +21,8 @@ Talking-video character replacement requires coordinated transfer of appearance 
 UniSwap formulates character replacement as *joint audio-video generation* in a single streaming model, so cross-modal interactions can coordinate generated speech and lip motion.
 
 ## Method
+
+![UniSwap pipeline: Stage 1 in-context pretraining, Stage 2 conditional streaming adaptation, Stage 3 efficient self-forcing DMD, and Feature-RoPE decomposition inference](assets/pipeline.webp)
 
 - **Swap-and-reconstruct supervision.** Aligned cross-identity pairs are impractical to collect, so UniSwap builds them from ordinary talking videos: an identity-reduced motion proxy replaces the person and voice conversion changes the timbre, while the original clip — its appearance and voice — serves as the reconstruction target.
 - **Stage 1 · In-context Pretraining.** Source, reference, and noisy target latents are concatenated into a unified sequence with aligned source–target coordinates, letting full-sequence attention learn joint visual and vocal identity replacement.
